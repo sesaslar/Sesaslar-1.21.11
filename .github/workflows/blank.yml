@@ -4,10 +4,8 @@ jobs:
   build:
     runs-on: ubuntu-latest
     steps:
-          - name: Dosyalari olustur
+      - name: Dosyalari olustur
         run: |
-          cat > settings.gradle <<'EOF'
-          cat > settings.gradle <<'EOF'
           pluginManagement {
               repositories {
                   maven { url = 'https://maven.fabricmc.net/' }
