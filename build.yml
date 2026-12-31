@@ -205,3 +205,15 @@ jobs:
         with:
           name: sesas-jar
           path: build/libs/*.jar
+  - name: Setup Java
+    uses: actions/setup-java@v4
+    with:
+      distribution: "temurin"
+      java-version: "21"
+  - name: Build JAR
+    run: chmod +x ./gradlew && ./gradlew build
+  - name: Upload JAR
+    uses: actions/upload-artifact@v4
+    with:
+      name: mod-jar
+      path: build/libs/*.jar
